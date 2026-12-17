@@ -130,3 +130,49 @@ def test_ratings_engine_strict_zero_leakage() -> None:
     snap_b2b = eng_a.snapshot_game_features(season=2026, game_date=pd.Timestamp("2025-11-04"), home_team="BOS", away_team="TOR")
     assert snap_b2b["h_is_b2b"] == 1.0
     assert snap_b2b["a_is_road_b2b"] == 1.0
+
+
+def test_operationalized_vig_cleared_ev_gate() -> None:
+    from nhl_model.predict import _classify_nhl_tier
+
+    # 1. Loose Exchange EV 3.4% that fails vigged BookEV >= 3.0% is demoted to LEAN
+    tier_loose, _ = _classify_nhl_tier(
+        best_ev_pct=3.4, book_ev_pct=0.6, orig_agrees=True,
+        prob_edge_pct=2.8, orig_prob_edge_pct=1.2, min_gp=20.0, goalies_confirmed=True,
+    )
+    assert tier_loose == "LEAN"
+
+    # 2. Longshot puck-line flicker (ExchEV 5.5%, BookEV 3.1%, but prob_edge only 1.8% < 2.5%) is blocked
+    tier_flicker, _ = _classify_nhl_tier(
+        best_ev_pct=5.5, book_ev_pct=3.1, orig_agrees=True,
+        prob_edge_pct=1.8, orig_prob_edge_pct=1.0, min_gp=20.0, goalies_confirmed=True,
+    )
+    assert tier_flicker == "LEAN"
+
+    # 3. Stale/broken quote (> 20% EV sanity cap) is blocked
+    tier_stale, _ = _classify_nhl_tier(
+        best_ev_pct=24.0, book_ev_pct=6.0, orig_agrees=True,
+        prob_edge_pct=8.0, orig_prob_edge_pct=5.0, min_gp=20.0, goalies_confirmed=True,
+    )
+    assert tier_stale == "PASS"
+
+    # 4. Vig-cleared BookEV >= 3.0% + ExchEV >= 5.0% + ProbEdge >= 2.5% + confirmed goalies -> PLAY / STRONG
+    tier_play, _ = _classify_nhl_tier(
+        best_ev_pct=6.2, book_ev_pct=3.3, orig_agrees=True,
+        prob_edge_pct=3.1, orig_prob_edge_pct=2.4, min_gp=20.0, goalies_confirmed=True,
+    )
+    assert tier_play == "PLAY"
+
+    tier_strong, _ = _classify_nhl_tier(
+        best_ev_pct=8.1, book_ev_pct=4.5, orig_agrees=True,
+        prob_edge_pct=4.0, orig_prob_edge_pct=3.2, min_gp=20.0, goalies_confirmed=True,
+    )
+    assert tier_strong == "STRONG"
+
+    # 5. Same edge without confirmed goalies -> WAIT_GOALIE
+    tier_wait, _ = _classify_nhl_tier(
+        best_ev_pct=6.8, book_ev_pct=3.5, orig_agrees=True,
+        prob_edge_pct=3.3, orig_prob_edge_pct=2.5, min_gp=20.0, goalies_confirmed=False,
+    )
+    assert tier_wait == "WAIT_GOALIE"
+

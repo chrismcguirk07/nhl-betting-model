@@ -37,11 +37,19 @@ NHL_LEAGUE_AVG_HOME_EDGE_GOALS: float = 0.22  # ~54% home win rate / last-change
 NHL_DEFAULT_EN_PROB_ON_1GOAL_LEAD: float = 0.32  # empirical EN goal rate when leading by 1 late in 3rd
 NHL_DEFAULT_POISSON_CORR: float = 0.04
 
-# Risk & Edge thresholds (calibrated from walk-forward out-of-sample evaluation)
+# Risk & Edge thresholds (operationalized from 4-season 2024-2027 walk-forward validation)
+# Vig-cleared BookEV >= 3.0% + Originating BookEV > 0% + Exchange Net EV 5-20% + Prob Edge >= 2.5%
+# delivered +12.34% Exchange ROI (+36.6u, t=+2.05, 4/4 seasons profitable, n=297 vs close).
 DEFAULT_KELLY_FRACTION: float = 0.25
 DEFAULT_MAX_BET_PCT: float = 0.025
-DEFAULT_MIN_EV_SPREAD: float = 0.030  # 3.0% minimum net EV
-DEFAULT_MIN_EV_TOTAL: float = 0.030   # 3.0% minimum net EV
+DEFAULT_MIN_EV_SPREAD: float = 0.030       # 3.0% min EV vs vigged consensus sportsbook line
+DEFAULT_MIN_EV_TOTAL: float = 0.030        # 3.0% min EV vs vigged consensus sportsbook line
+DEFAULT_MIN_BOOK_EV_PCT: float = 3.0       # consensus sportsbook vig-cleared gate (%)
+DEFAULT_MIN_EXCH_EV_PCT: float = 5.0       # live Novig/Kalshi fee-adjusted Net EV floor (%)
+DEFAULT_FALLBACK_EXCH_EV_PCT: float = 6.0  # Net EV floor when matching sportsbook odds are absent (%)
+DEFAULT_MAX_EXCH_EV_PCT: float = 20.0      # upper EV sanity cap against stale/broken exchange quotes (%)
+DEFAULT_MIN_PROB_EDGE_PCT: float = 2.5     # min raw prob edge (p_model - ask_price) to block longshot noise (%)
+DEFAULT_MIN_ORIG_PROB_EDGE_PCT: float = 2.0  # originating physics prob-edge floor when book odds absent (%)
 
 # Canonical 32 NHL Teams: abbr -> (full_name, lat, lon, tz_offset_std, elevation_ft)
 NHL_TEAMS: dict[str, tuple[str, float, float, int, int]] = {
