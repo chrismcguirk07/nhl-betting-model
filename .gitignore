@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.env
+data/raw/nhl_schedule_*.parquet
+data/raw/team_box_*.parquet
+data/raw/player_box_*.parquet
+data/raw/moneypuck_*.parquet
+data/raw/all_teams.csv
+data/processed/
+*.tmp
+!data/raw/espn_nhl_odds_*.parquet
+!data/artifacts/backtest_summary.json

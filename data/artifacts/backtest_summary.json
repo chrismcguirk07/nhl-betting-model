@@ -1,0 +1,1356 @@
+{
+  "calibration": {
+    "n_test_games": 4742,
+    "seasons_tested": [
+      2024,
+      2025,
+      2026,
+      2027
+    ],
+    "n_spread_odds_games": 4579,
+    "n_total_odds_games": 4548,
+    "margin_mae": 2.1201,
+    "margin_rmse": 2.5327,
+    "total_mae": 1.854,
+    "total_rmse": 2.3082,
+    "spread_brier_market": 0.22851,
+    "spread_brier_originating": 0.22978,
+    "spread_brier_anchored": 0.22839,
+    "spread_logloss_market": 0.64924,
+    "spread_logloss_anchored": 0.64896,
+    "total_brier_market": 0.24982,
+    "total_brier_originating": 0.25086,
+    "total_brier_anchored": 0.24991,
+    "total_logloss_market": 0.69279,
+    "total_logloss_anchored": 0.69298
+  },
+  "sweeps": {
+    "spread": {
+      "originating": [
+        {
+          "min_ev_pct": 1.0,
+          "vs_close": {
+            "label": "spread_originating_close_0.01",
+            "n_bets": 2033,
+            "wins": 990,
+            "losses": 1043,
+            "pushes": 0,
+            "win_pct": 48.7,
+            "roi_book_pct": -5.77,
+            "roi_exch_3pct": -2.32,
+            "roi_zero_vig_pct": -0.81,
+            "avg_ev_pct": 6.68,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_originating_open_0.01",
+            "n_bets": 2194,
+            "wins": 1143,
+            "losses": 1051,
+            "pushes": 0,
+            "win_pct": 52.1,
+            "roi_book_pct": -1.29,
+            "roi_exch_3pct": 2.11,
+            "roi_zero_vig_pct": 3.65,
+            "avg_ev_pct": 7.11,
+            "avg_clv_prob_pct": 0.05
+          }
+        },
+        {
+          "min_ev_pct": 2.0,
+          "vs_close": {
+            "label": "spread_originating_close_0.02",
+            "n_bets": 1746,
+            "wins": 842,
+            "losses": 904,
+            "pushes": 0,
+            "win_pct": 48.22,
+            "roi_book_pct": -5.43,
+            "roi_exch_3pct": -1.93,
+            "roi_zero_vig_pct": -0.39,
+            "avg_ev_pct": 7.53,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_originating_open_0.02",
+            "n_bets": 1936,
+            "wins": 999,
+            "losses": 937,
+            "pushes": 0,
+            "win_pct": 51.6,
+            "roi_book_pct": -1.21,
+            "roi_exch_3pct": 2.21,
+            "roi_zero_vig_pct": 3.77,
+            "avg_ev_pct": 7.86,
+            "avg_clv_prob_pct": 0.14
+          }
+        },
+        {
+          "min_ev_pct": 3.0,
+          "vs_close": {
+            "label": "spread_originating_close_0.03",
+            "n_bets": 1447,
+            "wins": 701,
+            "losses": 746,
+            "pushes": 0,
+            "win_pct": 48.45,
+            "roi_book_pct": -3.23,
+            "roi_exch_3pct": 0.39,
+            "roi_zero_vig_pct": 2.0,
+            "avg_ev_pct": 8.56,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_originating_open_0.03",
+            "n_bets": 1653,
+            "wins": 855,
+            "losses": 798,
+            "pushes": 0,
+            "win_pct": 51.72,
+            "roi_book_pct": 0.54,
+            "roi_exch_3pct": 4.08,
+            "roi_zero_vig_pct": 5.7,
+            "avg_ev_pct": 8.78,
+            "avg_clv_prob_pct": 0.33
+          }
+        },
+        {
+          "min_ev_pct": 4.0,
+          "vs_close": {
+            "label": "spread_originating_close_0.04",
+            "n_bets": 1206,
+            "wins": 582,
+            "losses": 624,
+            "pushes": 0,
+            "win_pct": 48.26,
+            "roi_book_pct": -2.11,
+            "roi_exch_3pct": 1.64,
+            "roi_zero_vig_pct": 3.29,
+            "avg_ev_pct": 9.58,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_originating_open_0.04",
+            "n_bets": 1419,
+            "wins": 730,
+            "losses": 689,
+            "pushes": 0,
+            "win_pct": 51.44,
+            "roi_book_pct": 1.47,
+            "roi_exch_3pct": 5.1,
+            "roi_zero_vig_pct": 6.76,
+            "avg_ev_pct": 9.65,
+            "avg_clv_prob_pct": 0.59
+          }
+        },
+        {
+          "min_ev_pct": 5.0,
+          "vs_close": {
+            "label": "spread_originating_close_0.05",
+            "n_bets": 1005,
+            "wins": 481,
+            "losses": 524,
+            "pushes": 0,
+            "win_pct": 47.86,
+            "roi_book_pct": -1.15,
+            "roi_exch_3pct": 2.67,
+            "roi_zero_vig_pct": 4.37,
+            "avg_ev_pct": 10.6,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_originating_open_0.05",
+            "n_bets": 1199,
+            "wins": 610,
+            "losses": 589,
+            "pushes": 0,
+            "win_pct": 50.88,
+            "roi_book_pct": 2.14,
+            "roi_exch_3pct": 5.89,
+            "roi_zero_vig_pct": 7.59,
+            "avg_ev_pct": 10.59,
+            "avg_clv_prob_pct": 0.64
+          }
+        }
+      ],
+      "anchored": [
+        {
+          "min_ev_pct": 1.0,
+          "vs_close": {
+            "label": "spread_anchored_close_0.01",
+            "n_bets": 547,
+            "wins": 256,
+            "losses": 291,
+            "pushes": 0,
+            "win_pct": 46.8,
+            "roi_book_pct": -2.7,
+            "roi_exch_3pct": 0.96,
+            "roi_zero_vig_pct": 2.64,
+            "avg_ev_pct": 3.61,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_anchored_open_0.01",
+            "n_bets": 1074,
+            "wins": 515,
+            "losses": 559,
+            "pushes": 0,
+            "win_pct": 47.95,
+            "roi_book_pct": -7.58,
+            "roi_exch_3pct": -4.46,
+            "roi_zero_vig_pct": -2.98,
+            "avg_ev_pct": 5.99,
+            "avg_clv_prob_pct": 0.64
+          }
+        },
+        {
+          "min_ev_pct": 2.0,
+          "vs_close": {
+            "label": "spread_anchored_close_0.02",
+            "n_bets": 349,
+            "wins": 159,
+            "losses": 190,
+            "pushes": 0,
+            "win_pct": 45.56,
+            "roi_book_pct": -2.79,
+            "roi_exch_3pct": 1.02,
+            "roi_zero_vig_pct": 2.73,
+            "avg_ev_pct": 4.85,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_anchored_open_0.02",
+            "n_bets": 830,
+            "wins": 395,
+            "losses": 435,
+            "pushes": 0,
+            "win_pct": 47.59,
+            "roi_book_pct": -6.68,
+            "roi_exch_3pct": -3.49,
+            "roi_zero_vig_pct": -1.98,
+            "avg_ev_pct": 7.32,
+            "avg_clv_prob_pct": 0.78
+          }
+        },
+        {
+          "min_ev_pct": 3.0,
+          "vs_close": {
+            "label": "spread_anchored_close_0.03",
+            "n_bets": 232,
+            "wins": 103,
+            "losses": 129,
+            "pushes": 0,
+            "win_pct": 44.4,
+            "roi_book_pct": -3.81,
+            "roi_exch_3pct": 0.09,
+            "roi_zero_vig_pct": 1.81,
+            "avg_ev_pct": 6.05,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_anchored_open_0.03",
+            "n_bets": 682,
+            "wins": 328,
+            "losses": 354,
+            "pushes": 0,
+            "win_pct": 48.09,
+            "roi_book_pct": -3.69,
+            "roi_exch_3pct": -0.29,
+            "roi_zero_vig_pct": 1.3,
+            "avg_ev_pct": 8.36,
+            "avg_clv_prob_pct": 0.68
+          }
+        },
+        {
+          "min_ev_pct": 4.0,
+          "vs_close": {
+            "label": "spread_anchored_close_0.04",
+            "n_bets": 158,
+            "wins": 70,
+            "losses": 88,
+            "pushes": 0,
+            "win_pct": 44.3,
+            "roi_book_pct": -4.22,
+            "roi_exch_3pct": -0.4,
+            "roi_zero_vig_pct": 1.31,
+            "avg_ev_pct": 7.26,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_anchored_open_0.04",
+            "n_bets": 563,
+            "wins": 275,
+            "losses": 288,
+            "pushes": 0,
+            "win_pct": 48.85,
+            "roi_book_pct": -1.03,
+            "roi_exch_3pct": 2.46,
+            "roi_zero_vig_pct": 4.12,
+            "avg_ev_pct": 9.4,
+            "avg_clv_prob_pct": 0.67
+          }
+        },
+        {
+          "min_ev_pct": 5.0,
+          "vs_close": {
+            "label": "spread_anchored_close_0.05",
+            "n_bets": 107,
+            "wins": 45,
+            "losses": 62,
+            "pushes": 0,
+            "win_pct": 42.06,
+            "roi_book_pct": -6.06,
+            "roi_exch_3pct": -2.3,
+            "roi_zero_vig_pct": -0.58,
+            "avg_ev_pct": 8.55,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_anchored_open_0.05",
+            "n_bets": 471,
+            "wins": 233,
+            "losses": 238,
+            "pushes": 0,
+            "win_pct": 49.47,
+            "roi_book_pct": 0.42,
+            "roi_exch_3pct": 3.9,
+            "roi_zero_vig_pct": 5.58,
+            "avg_ev_pct": 10.37,
+            "avg_clv_prob_pct": 0.86
+          }
+        }
+      ],
+      "aligned": [
+        {
+          "min_ev_pct": 1.0,
+          "vs_close": {
+            "label": "spread_aligned_close_0.01",
+            "n_bets": 232,
+            "wins": 103,
+            "losses": 129,
+            "pushes": 0,
+            "win_pct": 44.4,
+            "roi_book_pct": -6.82,
+            "roi_exch_3pct": -3.25,
+            "roi_zero_vig_pct": -1.63,
+            "avg_ev_pct": 4.09,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_aligned_open_0.01",
+            "n_bets": 920,
+            "wins": 457,
+            "losses": 463,
+            "pushes": 0,
+            "win_pct": 49.67,
+            "roi_book_pct": -5.46,
+            "roi_exch_3pct": -2.36,
+            "roi_zero_vig_pct": -0.88,
+            "avg_ev_pct": 6.44,
+            "avg_clv_prob_pct": 0.29
+          }
+        },
+        {
+          "min_ev_pct": 2.0,
+          "vs_close": {
+            "label": "spread_aligned_close_0.02",
+            "n_bets": 157,
+            "wins": 73,
+            "losses": 84,
+            "pushes": 0,
+            "win_pct": 46.5,
+            "roi_book_pct": -0.26,
+            "roi_exch_3pct": 3.67,
+            "roi_zero_vig_pct": 5.44,
+            "avg_ev_pct": 5.38,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_aligned_open_0.02",
+            "n_bets": 739,
+            "wins": 358,
+            "losses": 381,
+            "pushes": 0,
+            "win_pct": 48.44,
+            "roi_book_pct": -6.18,
+            "roi_exch_3pct": -3.06,
+            "roi_zero_vig_pct": -1.56,
+            "avg_ev_pct": 7.65,
+            "avg_clv_prob_pct": 0.5
+          }
+        },
+        {
+          "min_ev_pct": 3.0,
+          "vs_close": {
+            "label": "spread_aligned_close_0.03",
+            "n_bets": 106,
+            "wins": 51,
+            "losses": 55,
+            "pushes": 0,
+            "win_pct": 48.11,
+            "roi_book_pct": 4.64,
+            "roi_exch_3pct": 8.82,
+            "roi_zero_vig_pct": 10.7,
+            "avg_ev_pct": 6.78,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_aligned_open_0.03",
+            "n_bets": 623,
+            "wins": 302,
+            "losses": 321,
+            "pushes": 0,
+            "win_pct": 48.48,
+            "roi_book_pct": -4.16,
+            "roi_exch_3pct": -0.89,
+            "roi_zero_vig_pct": 0.67,
+            "avg_ev_pct": 8.61,
+            "avg_clv_prob_pct": 0.49
+          }
+        },
+        {
+          "min_ev_pct": 4.0,
+          "vs_close": {
+            "label": "spread_aligned_close_0.04",
+            "n_bets": 77,
+            "wins": 39,
+            "losses": 38,
+            "pushes": 0,
+            "win_pct": 50.65,
+            "roi_book_pct": 7.87,
+            "roi_exch_3pct": 12.01,
+            "roi_zero_vig_pct": 13.91,
+            "avg_ev_pct": 8.01,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_aligned_open_0.04",
+            "n_bets": 524,
+            "wins": 255,
+            "losses": 269,
+            "pushes": 0,
+            "win_pct": 48.66,
+            "roi_book_pct": -2.31,
+            "roi_exch_3pct": 1.06,
+            "roi_zero_vig_pct": 2.68,
+            "avg_ev_pct": 9.58,
+            "avg_clv_prob_pct": 0.61
+          }
+        },
+        {
+          "min_ev_pct": 5.0,
+          "vs_close": {
+            "label": "spread_aligned_close_0.05",
+            "n_bets": 50,
+            "wins": 24,
+            "losses": 26,
+            "pushes": 0,
+            "win_pct": 48.0,
+            "roi_book_pct": 8.03,
+            "roi_exch_3pct": 12.45,
+            "roi_zero_vig_pct": 14.44,
+            "avg_ev_pct": 9.86,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "spread_aligned_open_0.05",
+            "n_bets": 438,
+            "wins": 218,
+            "losses": 220,
+            "pushes": 0,
+            "win_pct": 49.77,
+            "roi_book_pct": 0.19,
+            "roi_exch_3pct": 3.59,
+            "roi_zero_vig_pct": 5.25,
+            "avg_ev_pct": 10.59,
+            "avg_clv_prob_pct": 0.8
+          }
+        }
+      ],
+      "buckets_open_2_5pct": [
+        {
+          "label": "AWAY_DOG_+1.5",
+          "n_bets": 232,
+          "wins": 134,
+          "losses": 98,
+          "pushes": 0,
+          "win_pct": 57.76,
+          "roi_book_pct": -5.49,
+          "roi_exch_3pct": -3.92,
+          "roi_zero_vig_pct": -2.74,
+          "avg_ev_pct": 7.15,
+          "avg_clv_prob_pct": -1.33
+        },
+        {
+          "label": "AWAY_FAV_-1.5",
+          "n_bets": 119,
+          "wins": 43,
+          "losses": 76,
+          "pushes": 0,
+          "win_pct": 36.13,
+          "roi_book_pct": -9.69,
+          "roi_exch_3pct": -5.17,
+          "roi_zero_vig_pct": -3.35,
+          "avg_ev_pct": 8.98,
+          "avg_clv_prob_pct": 1.81
+        },
+        {
+          "label": "HOME_DOG_+1.5",
+          "n_bets": 90,
+          "wins": 59,
+          "losses": 31,
+          "pushes": 0,
+          "win_pct": 65.56,
+          "roi_book_pct": 4.55,
+          "roi_exch_3pct": 6.98,
+          "roi_zero_vig_pct": 8.26,
+          "avg_ev_pct": 7.35,
+          "avg_clv_prob_pct": -0.71
+        },
+        {
+          "label": "HOME_FAV_-1.5",
+          "n_bets": 240,
+          "wins": 93,
+          "losses": 147,
+          "pushes": 0,
+          "win_pct": 38.75,
+          "roi_book_pct": -7.7,
+          "roi_exch_3pct": -3.43,
+          "roi_zero_vig_pct": -1.64,
+          "avg_ev_pct": 8.88,
+          "avg_clv_prob_pct": 2.38
+        }
+      ],
+      "buckets_close_2_5pct": [
+        {
+          "label": "AWAY_DOG_+1.5",
+          "n_bets": 35,
+          "wins": 23,
+          "losses": 12,
+          "pushes": 0,
+          "win_pct": 65.71,
+          "roi_book_pct": 16.92,
+          "roi_exch_3pct": 19.54,
+          "roi_zero_vig_pct": 21.21,
+          "avg_ev_pct": 3.78,
+          "avg_clv_prob_pct": null
+        },
+        {
+          "label": "AWAY_FAV_-1.5",
+          "n_bets": 48,
+          "wins": 14,
+          "losses": 34,
+          "pushes": 0,
+          "win_pct": 29.17,
+          "roi_book_pct": -25.31,
+          "roi_exch_3pct": -21.61,
+          "roi_zero_vig_pct": -20.09,
+          "avg_ev_pct": 5.72,
+          "avg_clv_prob_pct": null
+        },
+        {
+          "label": "HOME_DOG_+1.5",
+          "n_bets": 5,
+          "wins": 4,
+          "losses": 1,
+          "pushes": 0,
+          "win_pct": 80.0,
+          "roi_book_pct": 15.3,
+          "roi_exch_3pct": 18.13,
+          "roi_zero_vig_pct": 19.31,
+          "avg_ev_pct": 4.85,
+          "avg_clv_prob_pct": null
+        },
+        {
+          "label": "HOME_FAV_-1.5",
+          "n_bets": 40,
+          "wins": 21,
+          "losses": 19,
+          "pushes": 0,
+          "win_pct": 52.5,
+          "roi_book_pct": 24.42,
+          "roi_exch_3pct": 29.93,
+          "roi_zero_vig_pct": 32.32,
+          "avg_ev_pct": 8.71,
+          "avg_clv_prob_pct": null
+        }
+      ],
+      "by_season_open_2_5pct": [
+        {
+          "label": "2024",
+          "n_bets": 559,
+          "wins": 275,
+          "losses": 284,
+          "pushes": 0,
+          "win_pct": 49.19,
+          "roi_book_pct": -5.96,
+          "roi_exch_3pct": -2.65,
+          "roi_zero_vig_pct": -1.16,
+          "avg_ev_pct": 8.55,
+          "avg_clv_prob_pct": 0.04
+        },
+        {
+          "label": "2025",
+          "n_bets": 32,
+          "wins": 20,
+          "losses": 12,
+          "pushes": 0,
+          "win_pct": 62.5,
+          "roi_book_pct": 16.21,
+          "roi_exch_3pct": 19.49,
+          "roi_zero_vig_pct": 21.26,
+          "avg_ev_pct": 5.44,
+          "avg_clv_prob_pct": 1.03
+        },
+        {
+          "label": "2026",
+          "n_bets": 70,
+          "wins": 26,
+          "losses": 44,
+          "pushes": 0,
+          "win_pct": 37.14,
+          "roi_book_pct": -8.81,
+          "roi_exch_3pct": -6.74,
+          "roi_zero_vig_pct": -5.01,
+          "avg_ev_pct": 6.78,
+          "avg_clv_prob_pct": 3.88
+        },
+        {
+          "label": "2027",
+          "n_bets": 20,
+          "wins": 8,
+          "losses": 12,
+          "pushes": 0,
+          "win_pct": 40.0,
+          "roi_book_pct": -21.93,
+          "roi_exch_3pct": -19.43,
+          "roi_zero_vig_pct": -18.18,
+          "avg_ev_pct": 4.64,
+          "avg_clv_prob_pct": 4.43
+        }
+      ]
+    },
+    "total": {
+      "originating": [
+        {
+          "min_ev_pct": 1.0,
+          "vs_close": {
+            "label": "total_originating_close_0.01",
+            "n_bets": 2475,
+            "wins": 1251,
+            "losses": 1220,
+            "pushes": 4,
+            "win_pct": 50.63,
+            "roi_book_pct": -2.24,
+            "roi_exch_3pct": 0.64,
+            "roi_zero_vig_pct": 2.18,
+            "avg_ev_pct": 7.18,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_originating_open_0.01",
+            "n_bets": 2480,
+            "wins": 1301,
+            "losses": 1176,
+            "pushes": 3,
+            "win_pct": 52.52,
+            "roi_book_pct": 0.93,
+            "roi_exch_3pct": 3.83,
+            "roi_zero_vig_pct": 5.41,
+            "avg_ev_pct": 7.14,
+            "avg_clv_prob_pct": 0.65
+          }
+        },
+        {
+          "min_ev_pct": 2.0,
+          "vs_close": {
+            "label": "total_originating_close_0.02",
+            "n_bets": 2163,
+            "wins": 1095,
+            "losses": 1064,
+            "pushes": 4,
+            "win_pct": 50.72,
+            "roi_book_pct": -1.9,
+            "roi_exch_3pct": 1.01,
+            "roi_zero_vig_pct": 2.56,
+            "avg_ev_pct": 8.0,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_originating_open_0.02",
+            "n_bets": 2201,
+            "wins": 1146,
+            "losses": 1052,
+            "pushes": 3,
+            "win_pct": 52.14,
+            "roi_book_pct": 0.31,
+            "roi_exch_3pct": 3.2,
+            "roi_zero_vig_pct": 4.78,
+            "avg_ev_pct": 7.86,
+            "avg_clv_prob_pct": 0.74
+          }
+        },
+        {
+          "min_ev_pct": 3.0,
+          "vs_close": {
+            "label": "total_originating_close_0.03",
+            "n_bets": 1889,
+            "wins": 954,
+            "losses": 931,
+            "pushes": 4,
+            "win_pct": 50.61,
+            "roi_book_pct": -1.93,
+            "roi_exch_3pct": 0.98,
+            "roi_zero_vig_pct": 2.54,
+            "avg_ev_pct": 8.8,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_originating_open_0.03",
+            "n_bets": 1920,
+            "wins": 1017,
+            "losses": 900,
+            "pushes": 3,
+            "win_pct": 53.05,
+            "roi_book_pct": 2.06,
+            "roi_exch_3pct": 5.0,
+            "roi_zero_vig_pct": 6.61,
+            "avg_ev_pct": 8.64,
+            "avg_clv_prob_pct": 0.82
+          }
+        },
+        {
+          "min_ev_pct": 4.0,
+          "vs_close": {
+            "label": "total_originating_close_0.04",
+            "n_bets": 1631,
+            "wins": 821,
+            "losses": 807,
+            "pushes": 3,
+            "win_pct": 50.43,
+            "roi_book_pct": -2.15,
+            "roi_exch_3pct": 0.76,
+            "roi_zero_vig_pct": 2.32,
+            "avg_ev_pct": 9.64,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_originating_open_0.04",
+            "n_bets": 1667,
+            "wins": 888,
+            "losses": 776,
+            "pushes": 3,
+            "win_pct": 53.37,
+            "roi_book_pct": 2.86,
+            "roi_exch_3pct": 5.84,
+            "roi_zero_vig_pct": 7.46,
+            "avg_ev_pct": 9.42,
+            "avg_clv_prob_pct": 0.81
+          }
+        },
+        {
+          "min_ev_pct": 5.0,
+          "vs_close": {
+            "label": "total_originating_close_0.05",
+            "n_bets": 1416,
+            "wins": 715,
+            "losses": 699,
+            "pushes": 2,
+            "win_pct": 50.57,
+            "roi_book_pct": -1.68,
+            "roi_exch_3pct": 1.27,
+            "roi_zero_vig_pct": 2.84,
+            "avg_ev_pct": 10.41,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_originating_open_0.05",
+            "n_bets": 1432,
+            "wins": 770,
+            "losses": 660,
+            "pushes": 2,
+            "win_pct": 53.85,
+            "roi_book_pct": 3.9,
+            "roi_exch_3pct": 6.92,
+            "roi_zero_vig_pct": 8.56,
+            "avg_ev_pct": 10.23,
+            "avg_clv_prob_pct": 0.83
+          }
+        }
+      ],
+      "anchored": [
+        {
+          "min_ev_pct": 1.0,
+          "vs_close": {
+            "label": "total_anchored_close_0.01",
+            "n_bets": 715,
+            "wins": 353,
+            "losses": 361,
+            "pushes": 1,
+            "win_pct": 49.44,
+            "roi_book_pct": -3.78,
+            "roi_exch_3pct": -1.0,
+            "roi_zero_vig_pct": 0.54,
+            "avg_ev_pct": 3.36,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_anchored_open_0.01",
+            "n_bets": 1600,
+            "wins": 822,
+            "losses": 775,
+            "pushes": 3,
+            "win_pct": 51.47,
+            "roi_book_pct": -0.09,
+            "roi_exch_3pct": 2.82,
+            "roi_zero_vig_pct": 4.41,
+            "avg_ev_pct": 6.24,
+            "avg_clv_prob_pct": 0.46
+          }
+        },
+        {
+          "min_ev_pct": 2.0,
+          "vs_close": {
+            "label": "total_anchored_close_0.02",
+            "n_bets": 482,
+            "wins": 238,
+            "losses": 244,
+            "pushes": 0,
+            "win_pct": 49.38,
+            "roi_book_pct": -3.75,
+            "roi_exch_3pct": -1.0,
+            "roi_zero_vig_pct": 0.53,
+            "avg_ev_pct": 4.26,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_anchored_open_0.02",
+            "n_bets": 1284,
+            "wins": 648,
+            "losses": 633,
+            "pushes": 3,
+            "win_pct": 50.59,
+            "roi_book_pct": -1.75,
+            "roi_exch_3pct": 1.13,
+            "roi_zero_vig_pct": 2.7,
+            "avg_ev_pct": 7.42,
+            "avg_clv_prob_pct": 0.5
+          }
+        },
+        {
+          "min_ev_pct": 3.0,
+          "vs_close": {
+            "label": "total_anchored_close_0.03",
+            "n_bets": 298,
+            "wins": 158,
+            "losses": 140,
+            "pushes": 0,
+            "win_pct": 53.02,
+            "roi_book_pct": 3.3,
+            "roi_exch_3pct": 6.19,
+            "roi_zero_vig_pct": 7.84,
+            "avg_ev_pct": 5.37,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_anchored_open_0.03",
+            "n_bets": 1053,
+            "wins": 532,
+            "losses": 518,
+            "pushes": 3,
+            "win_pct": 50.67,
+            "roi_book_pct": -1.44,
+            "roi_exch_3pct": 1.46,
+            "roi_zero_vig_pct": 3.03,
+            "avg_ev_pct": 8.5,
+            "avg_clv_prob_pct": 0.55
+          }
+        },
+        {
+          "min_ev_pct": 4.0,
+          "vs_close": {
+            "label": "total_anchored_close_0.04",
+            "n_bets": 191,
+            "wins": 107,
+            "losses": 84,
+            "pushes": 0,
+            "win_pct": 56.02,
+            "roi_book_pct": 9.37,
+            "roi_exch_3pct": 12.42,
+            "roi_zero_vig_pct": 14.16,
+            "avg_ev_pct": 6.43,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_anchored_open_0.04",
+            "n_bets": 854,
+            "wins": 432,
+            "losses": 419,
+            "pushes": 3,
+            "win_pct": 50.76,
+            "roi_book_pct": -1.2,
+            "roi_exch_3pct": 1.73,
+            "roi_zero_vig_pct": 3.3,
+            "avg_ev_pct": 9.67,
+            "avg_clv_prob_pct": 0.52
+          }
+        },
+        {
+          "min_ev_pct": 5.0,
+          "vs_close": {
+            "label": "total_anchored_close_0.05",
+            "n_bets": 117,
+            "wins": 67,
+            "losses": 50,
+            "pushes": 0,
+            "win_pct": 57.26,
+            "roi_book_pct": 12.91,
+            "roi_exch_3pct": 15.98,
+            "roi_zero_vig_pct": 17.8,
+            "avg_ev_pct": 7.65,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_anchored_open_0.05",
+            "n_bets": 738,
+            "wins": 377,
+            "losses": 359,
+            "pushes": 2,
+            "win_pct": 51.22,
+            "roi_book_pct": -0.04,
+            "roi_exch_3pct": 2.94,
+            "roi_zero_vig_pct": 4.54,
+            "avg_ev_pct": 10.48,
+            "avg_clv_prob_pct": 0.56
+          }
+        }
+      ],
+      "aligned": [
+        {
+          "min_ev_pct": 1.0,
+          "vs_close": {
+            "label": "total_aligned_close_0.01",
+            "n_bets": 614,
+            "wins": 303,
+            "losses": 311,
+            "pushes": 0,
+            "win_pct": 49.35,
+            "roi_book_pct": -3.78,
+            "roi_exch_3pct": -0.98,
+            "roi_zero_vig_pct": 0.55,
+            "avg_ev_pct": 3.48,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_aligned_open_0.01",
+            "n_bets": 1471,
+            "wins": 754,
+            "losses": 714,
+            "pushes": 3,
+            "win_pct": 51.36,
+            "roi_book_pct": -0.53,
+            "roi_exch_3pct": 2.37,
+            "roi_zero_vig_pct": 3.94,
+            "avg_ev_pct": 6.54,
+            "avg_clv_prob_pct": 0.52
+          }
+        },
+        {
+          "min_ev_pct": 2.0,
+          "vs_close": {
+            "label": "total_aligned_close_0.02",
+            "n_bets": 423,
+            "wins": 206,
+            "losses": 217,
+            "pushes": 0,
+            "win_pct": 48.7,
+            "roi_book_pct": -4.73,
+            "roi_exch_3pct": -2.0,
+            "roi_zero_vig_pct": -0.48,
+            "avg_ev_pct": 4.37,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_aligned_open_0.02",
+            "n_bets": 1215,
+            "wins": 610,
+            "losses": 602,
+            "pushes": 3,
+            "win_pct": 50.33,
+            "roi_book_pct": -2.43,
+            "roi_exch_3pct": 0.43,
+            "roi_zero_vig_pct": 1.98,
+            "avg_ev_pct": 7.61,
+            "avg_clv_prob_pct": 0.51
+          }
+        },
+        {
+          "min_ev_pct": 3.0,
+          "vs_close": {
+            "label": "total_aligned_close_0.03",
+            "n_bets": 268,
+            "wins": 140,
+            "losses": 128,
+            "pushes": 0,
+            "win_pct": 52.24,
+            "roi_book_pct": 1.91,
+            "roi_exch_3pct": 4.76,
+            "roi_zero_vig_pct": 6.38,
+            "avg_ev_pct": 5.46,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_aligned_open_0.03",
+            "n_bets": 1014,
+            "wins": 512,
+            "losses": 499,
+            "pushes": 3,
+            "win_pct": 50.64,
+            "roi_book_pct": -1.66,
+            "roi_exch_3pct": 1.23,
+            "roi_zero_vig_pct": 2.8,
+            "avg_ev_pct": 8.63,
+            "avg_clv_prob_pct": 0.56
+          }
+        },
+        {
+          "min_ev_pct": 4.0,
+          "vs_close": {
+            "label": "total_aligned_close_0.04",
+            "n_bets": 178,
+            "wins": 98,
+            "losses": 80,
+            "pushes": 0,
+            "win_pct": 55.06,
+            "roi_book_pct": 7.42,
+            "roi_exch_3pct": 10.39,
+            "roi_zero_vig_pct": 12.1,
+            "avg_ev_pct": 6.46,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_aligned_open_0.04",
+            "n_bets": 831,
+            "wins": 424,
+            "losses": 404,
+            "pushes": 3,
+            "win_pct": 51.21,
+            "roi_book_pct": -0.35,
+            "roi_exch_3pct": 2.6,
+            "roi_zero_vig_pct": 4.19,
+            "avg_ev_pct": 9.76,
+            "avg_clv_prob_pct": 0.53
+          }
+        },
+        {
+          "min_ev_pct": 5.0,
+          "vs_close": {
+            "label": "total_aligned_close_0.05",
+            "n_bets": 111,
+            "wins": 63,
+            "losses": 48,
+            "pushes": 0,
+            "win_pct": 56.76,
+            "roi_book_pct": 11.66,
+            "roi_exch_3pct": 14.69,
+            "roi_zero_vig_pct": 16.48,
+            "avg_ev_pct": 7.65,
+            "avg_clv_prob_pct": null
+          },
+          "vs_open_clv": {
+            "label": "total_aligned_open_0.05",
+            "n_bets": 723,
+            "wins": 372,
+            "losses": 349,
+            "pushes": 2,
+            "win_pct": 51.6,
+            "roi_book_pct": 0.65,
+            "roi_exch_3pct": 3.65,
+            "roi_zero_vig_pct": 5.25,
+            "avg_ev_pct": 10.55,
+            "avg_clv_prob_pct": 0.57
+          }
+        }
+      ],
+      "buckets_open_2_5pct": [
+        {
+          "label": "OVER_5.0",
+          "n_bets": 1,
+          "wins": 1,
+          "losses": 0,
+          "pushes": 0,
+          "win_pct": 100.0,
+          "roi_book_pct": 74.07,
+          "roi_exch_3pct": 77.88,
+          "roi_zero_vig_pct": 80.29,
+          "avg_ev_pct": 18.64,
+          "avg_clv_prob_pct": null
+        },
+        {
+          "label": "OVER_5.5",
+          "n_bets": 30,
+          "wins": 13,
+          "losses": 17,
+          "pushes": 0,
+          "win_pct": 43.33,
+          "roi_book_pct": -22.46,
+          "roi_exch_3pct": -20.62,
+          "roi_zero_vig_pct": -19.5,
+          "avg_ev_pct": 6.46,
+          "avg_clv_prob_pct": -0.16
+        },
+        {
+          "label": "OVER_6.0",
+          "n_bets": 5,
+          "wins": 3,
+          "losses": 0,
+          "pushes": 2,
+          "win_pct": 100.0,
+          "roi_book_pct": 92.35,
+          "roi_exch_3pct": 98.54,
+          "roi_zero_vig_pct": 101.58,
+          "avg_ev_pct": 10.97,
+          "avg_clv_prob_pct": 3.83
+        },
+        {
+          "label": "OVER_6.5",
+          "n_bets": 36,
+          "wins": 15,
+          "losses": 21,
+          "pushes": 0,
+          "win_pct": 41.67,
+          "roi_book_pct": -14.38,
+          "roi_exch_3pct": -11.77,
+          "roi_zero_vig_pct": -10.33,
+          "avg_ev_pct": 5.53,
+          "avg_clv_prob_pct": 2.46
+        },
+        {
+          "label": "UNDER_5.5",
+          "n_bets": 248,
+          "wins": 109,
+          "losses": 139,
+          "pushes": 0,
+          "win_pct": 43.95,
+          "roi_book_pct": -8.14,
+          "roi_exch_3pct": -5.35,
+          "roi_zero_vig_pct": -3.79,
+          "avg_ev_pct": 6.17,
+          "avg_clv_prob_pct": 1.87
+        },
+        {
+          "label": "UNDER_6.0",
+          "n_bets": 19,
+          "wins": 10,
+          "losses": 8,
+          "pushes": 1,
+          "win_pct": 55.56,
+          "roi_book_pct": 3.55,
+          "roi_exch_3pct": 6.59,
+          "roi_zero_vig_pct": 8.17,
+          "avg_ev_pct": 7.82,
+          "avg_clv_prob_pct": 0.3
+        },
+        {
+          "label": "UNDER_6.5",
+          "n_bets": 767,
+          "wins": 404,
+          "losses": 363,
+          "pushes": 0,
+          "win_pct": 52.67,
+          "roi_book_pct": 0.26,
+          "roi_exch_3pct": 3.18,
+          "roi_zero_vig_pct": 4.75,
+          "avg_ev_pct": 8.89,
+          "avg_clv_prob_pct": 0.02
+        },
+        {
+          "label": "UNDER_7.0",
+          "n_bets": 1,
+          "wins": 1,
+          "losses": 0,
+          "pushes": 0,
+          "win_pct": 100.0,
+          "roi_book_pct": 74.07,
+          "roi_exch_3pct": 77.55,
+          "roi_zero_vig_pct": 79.95,
+          "avg_ev_pct": 14.29,
+          "avg_clv_prob_pct": null
+        },
+        {
+          "label": "UNDER_7.5",
+          "n_bets": 1,
+          "wins": 1,
+          "losses": 0,
+          "pushes": 0,
+          "win_pct": 100.0,
+          "roi_book_pct": 74.07,
+          "roi_exch_3pct": 81.08,
+          "roi_zero_vig_pct": 83.59,
+          "avg_ev_pct": 29.98,
+          "avg_clv_prob_pct": 0.0
+        }
+      ],
+      "buckets_close_2_5pct": [
+        {
+          "label": "OVER_5.5",
+          "n_bets": 24,
+          "wins": 11,
+          "losses": 13,
+          "pushes": 0,
+          "win_pct": 45.83,
+          "roi_book_pct": -18.06,
+          "roi_exch_3pct": -16.16,
+          "roi_zero_vig_pct": -14.99,
+          "avg_ev_pct": 4.99,
+          "avg_clv_prob_pct": null
+        },
+        {
+          "label": "OVER_6.0",
+          "n_bets": 1,
+          "wins": 1,
+          "losses": 0,
+          "pushes": 0,
+          "win_pct": 100.0,
+          "roi_book_pct": 90.91,
+          "roi_exch_3pct": 97.0,
+          "roi_zero_vig_pct": 100.0,
+          "avg_ev_pct": 2.57,
+          "avg_clv_prob_pct": null
+        },
+        {
+          "label": "OVER_6.5",
+          "n_bets": 29,
+          "wins": 12,
+          "losses": 17,
+          "pushes": 0,
+          "win_pct": 41.38,
+          "roi_book_pct": -16.41,
+          "roi_exch_3pct": -13.88,
+          "roi_zero_vig_pct": -12.49,
+          "avg_ev_pct": 4.76,
+          "avg_clv_prob_pct": null
+        },
+        {
+          "label": "UNDER_5.5",
+          "n_bets": 36,
+          "wins": 14,
+          "losses": 22,
+          "pushes": 0,
+          "win_pct": 38.89,
+          "roi_book_pct": -19.04,
+          "roi_exch_3pct": -16.49,
+          "roi_zero_vig_pct": -15.11,
+          "avg_ev_pct": 4.25,
+          "avg_clv_prob_pct": null
+        },
+        {
+          "label": "UNDER_6.0",
+          "n_bets": 3,
+          "wins": 1,
+          "losses": 2,
+          "pushes": 0,
+          "win_pct": 33.33,
+          "roi_book_pct": -26.67,
+          "roi_exch_3pct": -24.09,
+          "roi_zero_vig_pct": -22.77,
+          "avg_ev_pct": 4.49,
+          "avg_clv_prob_pct": null
+        },
+        {
+          "label": "UNDER_6.5",
+          "n_bets": 251,
+          "wins": 133,
+          "losses": 118,
+          "pushes": 0,
+          "win_pct": 52.99,
+          "roi_book_pct": 3.29,
+          "roi_exch_3pct": 6.19,
+          "roi_zero_vig_pct": 7.84,
+          "avg_ev_pct": 4.94,
+          "avg_clv_prob_pct": null
+        },
+        {
+          "label": "UNDER_7.0",
+          "n_bets": 1,
+          "wins": 1,
+          "losses": 0,
+          "pushes": 0,
+          "win_pct": 100.0,
+          "roi_book_pct": 84.75,
+          "roi_exch_3pct": 90.05,
+          "roi_zero_vig_pct": 92.84,
+          "avg_ev_pct": 5.88,
+          "avg_clv_prob_pct": null
+        },
+        {
+          "label": "UNDER_7.5",
+          "n_bets": 1,
+          "wins": 1,
+          "losses": 0,
+          "pushes": 0,
+          "win_pct": 100.0,
+          "roi_book_pct": 60.24,
+          "roi_exch_3pct": 63.13,
+          "roi_zero_vig_pct": 65.09,
+          "avg_ev_pct": 3.61,
+          "avg_clv_prob_pct": null
+        }
+      ],
+      "by_season_open_2_5pct": [
+        {
+          "label": "2024",
+          "n_bets": 764,
+          "wins": 391,
+          "losses": 370,
+          "pushes": 3,
+          "win_pct": 51.38,
+          "roi_book_pct": -0.53,
+          "roi_exch_3pct": 2.4,
+          "roi_zero_vig_pct": 3.97,
+          "avg_ev_pct": 9.67,
+          "avg_clv_prob_pct": 0.54
+        },
+        {
+          "label": "2025",
+          "n_bets": 137,
+          "wins": 73,
+          "losses": 64,
+          "pushes": 0,
+          "win_pct": 53.28,
+          "roi_book_pct": 6.37,
+          "roi_exch_3pct": 9.62,
+          "roi_zero_vig_pct": 11.37,
+          "avg_ev_pct": 4.88,
+          "avg_clv_prob_pct": 1.18
+        },
+        {
+          "label": "2026",
+          "n_bets": 172,
+          "wins": 72,
+          "losses": 100,
+          "pushes": 0,
+          "win_pct": 41.86,
+          "roi_book_pct": -20.43,
+          "roi_exch_3pct": -18.24,
+          "roi_zero_vig_pct": -17.0,
+          "avg_ev_pct": 4.58,
+          "avg_clv_prob_pct": -0.12
+        },
+        {
+          "label": "2027",
+          "n_bets": 35,
+          "wins": 21,
+          "losses": 14,
+          "pushes": 0,
+          "win_pct": 60.0,
+          "roi_book_pct": 17.05,
+          "roi_exch_3pct": 20.53,
+          "roi_zero_vig_pct": 22.41,
+          "avg_ev_pct": 4.71,
+          "avg_clv_prob_pct": 0.4
+        }
+      ]
+    }
+  }
+}

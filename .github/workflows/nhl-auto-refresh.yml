@@ -1,0 +1,45 @@
+name: NHL Daily Auto-Refresh
+
+on:
+  schedule:
+    # 6:00 AM PT (14:00 UTC) morning slate + 11:30 AM PT (19:30 UTC) morning skates / goalie confirmations + 3:30 PM PT (23:30 UTC) pre-puck-drop confirmations
+    - cron: "0 14 * * *"
+    - cron: "30 19 * * *"
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: "Optional YYYY-MM-DD date override (default: today ET)"
+        required: false
+        default: ""
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cache NHL raw datasets
+        uses: actions/cache@v4
+        with:
+          path: data/raw
+          key: nhl-raw-v1-${{ github.run_id }}
+          restore-keys: |
+            nhl-raw-v1-
+      - name: Install package
+        run: pip install --upgrade pip && pip install -e .
+      - name: Build and publish NHL Spreads & Totals dashboard
+        env:
+          NHL_PUBLISH_URL: ${{ secrets.NHL_PUBLISH_URL || 'https://nba-prop-model-production.up.railway.app' }}
+          NHL_PUBLISH_TOKEN: ${{ secrets.NHL_PUBLISH_TOKEN || secrets.NFL_PUBLISH_TOKEN }}
+          NOVIG_KEY_ID: ${{ secrets.NOVIG_KEY_ID }}
+          NOVIG_PRIVATE_KEY: ${{ secrets.NOVIG_PRIVATE_KEY }}
+        run: |
+          if [ -n "${{ github.event.inputs.target_date }}" ]; then
+            python scripts/auto_build_and_publish_nhl.py --date "${{ github.event.inputs.target_date }}"
+          else
+            python scripts/auto_build_and_publish_nhl.py
+          fi
