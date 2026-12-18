@@ -2,16 +2,23 @@ name: NHL Daily Auto-Refresh
 
 on:
   schedule:
-    # 6:00 AM PT (14:00 UTC) morning slate + 11:30 AM PT (19:30 UTC) morning skates / goalie confirmations + 3:30 PM PT (23:30 UTC) pre-puck-drop confirmations
-    - cron: "0 14 * * *"
-    - cron: "30 19 * * *"
-    - cron: "30 23 * * *"
+    # Off-peak minutes avoid GitHub Actions :00/:30 queue congestion:
+    # 5:13 AM PT (13:13 UTC) early morning slate + 6:43 AM PT (14:43 UTC) pre-fallback retry
+    # + 11:23 AM PT (19:23 UTC) morning skates / goalie confirmations + 3:17 PM PT (23:17 UTC) pre-puck-drop
+    - cron: "13 13 * * *"
+    - cron: "43 14 * * *"
+    - cron: "23 19 * * *"
+    - cron: "17 23 * * *"
   workflow_dispatch:
     inputs:
       target_date:
         description: "Optional YYYY-MM-DD date override (default: today ET)"
         required: false
         default: ""
+
+concurrency:
+  group: nhl-auto-refresh
+  cancel-in-progress: false
 
 jobs:
   build-and-publish:

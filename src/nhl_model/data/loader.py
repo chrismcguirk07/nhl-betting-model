@@ -297,13 +297,32 @@ def load_moneypuck_team_games(
         "highDangerxGoalsAgainst",
         "highDangerGoalsAgainst",
     ]
-    print("[nhl-loader] Downloading MoneyPuck game-by-game team xG dataset...", flush=True)
-    resp = requests.get(MONEYPUCK_TEAMS_URL, timeout=90, headers={"User-Agent": "nhl-betting-model/1.0"})
-    resp.raise_for_status()
-    df = pd.read_csv(io.BytesIO(resp.content), usecols=lambda c: c in set(use_cols), low_memory=False)
-    df["season"] = pd.to_numeric(df["season"], errors="coerce") + 1  # align with SDV end-year convention
-    df = df[(df["season"] >= min_sdv) & (df["season"] <= max_sdv)].copy()
-    df = df[df["situation"].isin(["all", "5on5", "5on4", "4on5"])].copy()
+    print("[nhl-loader] Streaming MoneyPuck game-by-game team xG dataset...", flush=True)
+    use_cols_set = set(use_cols)
+    valid_sits = {"all", "5on5", "5on4", "4on5"}
+    kept_chunks: list[pd.DataFrame] = []
+    with requests.get(
+        MONEYPUCK_TEAMS_URL,
+        timeout=120,
+        headers={"User-Agent": "nhl-betting-model/1.0"},
+        stream=True,
+    ) as resp:
+        resp.raise_for_status()
+        resp.raw.decode_content = True
+        for chunk in pd.read_csv(
+            resp.raw,
+            usecols=lambda c: c in use_cols_set,
+            chunksize=25_000,
+            low_memory=False,
+        ):
+            s_col = pd.to_numeric(chunk["season"], errors="coerce") + 1
+            mask = (s_col >= min_sdv) & (s_col <= max_sdv) & chunk["situation"].isin(valid_sits)
+            if not mask.any():
+                continue
+            sub = chunk.loc[mask].copy()
+            sub["season"] = s_col.loc[mask].astype("int64")
+            kept_chunks.append(sub)
+    df = pd.concat(kept_chunks, ignore_index=True) if kept_chunks else pd.DataFrame(columns=use_cols)
     df["game_id"] = pd.to_numeric(df["gameId"], errors="coerce")
     df = df.dropna(subset=["game_id"]).copy()
     df["game_id"] = df["game_id"].astype("int64")
